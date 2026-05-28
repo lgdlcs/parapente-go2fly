@@ -18,7 +18,7 @@ Légende : ✅ donnée réelle scrapée · ⚠️ valeur de démo réaliste à v
 - ✅ Facebook : fb.com/786836194801095 · Instagram : non trouvé (`#`)
 
 ## Formulaire & suivi (à configurer)
-- ⚠️ Formspree : `demo` → **créer un endpoint réel**
+- ✅ Formspree : `f/xnjrlebb` (endpoint réel, partagé entre prospects)
 - ⚠️ GoatCounter : `demo` / tag `go2fly` → **créer un compte réel**
 - ✅ SITE_URL : `https://pouetpouets.github.io/parapente-go2fly`
 
