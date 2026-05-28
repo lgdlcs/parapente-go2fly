@@ -17,8 +17,8 @@ One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **GitHub Pages**.
       (`360 / 540 / 190 €`, plausibles Annecy).
 - [x] **Formulaire** — endpoint Formspree branché (`formspree.io/f/xnjrlebb`). Les messages
       arrivent par email ; le champ caché `prospect` identifie la maquette source.
-- [ ] **Analytics** — créer un compte GoatCounter et remplacer `demo.goatcounter.com` dans
-      `index.html`, ou supprimer le bloc `<script ... goatcounter>`.
+- [x] **Analytics** — GoatCounter branché (`legrand.goatcounter.com`, tag `/go2fly`). Stats
+      d'ouverture visibles sur `https://legrand.goatcounter.com`.
 - [x] **URL** — `SITE_URL` réglé sur `pouetpouets.github.io/parapente-go2fly` (canonical + og).
 - [ ] **Photos** (optionnel mais conseillé) — remplacer les photos de secours (sous licence CC,
       voir `images/CREDITS.md`) par celles de Go2Fly, en gardant les mêmes noms de fichiers.

@@ -22,7 +22,7 @@ Légende : ✅ donnée réelle scrapée · ⚠️ valeur de démo réaliste à v
 
 ## Formulaire & suivi (à configurer)
 - ✅ Formspree : `f/xnjrlebb` (endpoint réel, partagé entre prospects)
-- ⚠️ GoatCounter : `demo` / tag `go2fly` → **créer un compte réel**
+- ✅ GoatCounter : `legrand.goatcounter.com` (compte alt-tab studio), tag `/go2fly`
 - ✅ SITE_URL : `https://pouetpouets.github.io/parapente-go2fly`
 
 ## Tarifs ⚠️ (aucune info publique trouvée — prix de stages SIV plausibles à valider)
