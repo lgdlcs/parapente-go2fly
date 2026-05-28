@@ -1,7 +1,8 @@
 # Go2Fly — site vitrine (maquette)
 
-Maquette personnalisée pour **Go2Fly** (parapente, Doussard / lac d'Annecy), réalisée par
-Lucas Legrand. One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **GitHub Pages**.
+Maquette personnalisée pour **Go2Fly** — **école SIV & pilotage parapente** à Doussard / lac
+d'Annecy (cible : pilotes brevetés, pas de baptême touristique). Réalisée par **alt-tab studio**.
+One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **GitHub Pages**.
 
 ## Déployer sur GitHub Pages
 1. Pousser ce repo sur GitHub (commandes ci-dessous).
@@ -10,9 +11,10 @@ Lucas Legrand. One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **G
 
 ## ⚠️ À finaliser avant d'envoyer l'URL au prospect
 - [x] **Note Google** — badge réglé sur les vrais chiffres : **5,0 / 280 avis**.
-- [ ] **Textes d'avis** — les 6 cartes d'avis sont encore de la démo (Google bloque l'extraction
-      des textes). À remplacer par 6 vrais avis copiés depuis la fiche Google Business.
-- [ ] **Tarifs** — aucun prix public trouvé : valider/corriger `90 / 140 / 180 €` (standards Annecy).
+- [ ] **Textes d'avis** — les 6 cartes sont de la démo, réécrites en ton SIV/progression (Google
+      bloque l'extraction des vrais textes). À remplacer par 6 vrais avis de la fiche Google.
+- [ ] **Tarifs** — aucun prix public trouvé : valider/corriger les prix de stages SIV
+      (`360 / 540 / 190 €`, plausibles Annecy).
 - [x] **Formulaire** — endpoint Formspree branché (`formspree.io/f/xnjrlebb`). Les messages
       arrivent par email ; le champ caché `prospect` identifie la maquette source.
 - [ ] **Analytics** — créer un compte GoatCounter et remplacer `demo.goatcounter.com` dans
@@ -24,7 +26,8 @@ Lucas Legrand. One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **G
       bouton flottant en mode appel (bloc commenté en bas d'`index.html`).
 
 ## Données réelles déjà intégrées (scrapées)
-Nom · ville (Doussard) · tél `06 51 87 98 55` · email `alex_ciuhandu@yahoo.com` ·
+Nom · ville (Doussard) · **métier réel = école SIV/pilotage** (catégorie Google + go2fly.fr) ·
+note **5,0 / 280** Google · tél `06 51 87 98 55` · email `alex_ciuhandu@yahoo.com` ·
 adresse (Camping La Nublière, Doussard) · Facebook · agrément EFVL/CEFVL.
 
 ## Aperçu local
