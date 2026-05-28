@@ -22,8 +22,8 @@ One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **GitHub Pages**.
 - [x] **URL** — `SITE_URL` réglé sur `pouetpouets.github.io/parapente-go2fly` (canonical + og).
 - [ ] **Photos** (optionnel mais conseillé) — remplacer les photos de secours (sous licence CC,
       voir `images/CREDITS.md`) par celles de Go2Fly, en gardant les mêmes noms de fichiers.
-- [ ] **WhatsApp** — vérifier que le `06 51 87 98 55` est bien sur WhatsApp ; sinon basculer le
-      bouton flottant en mode appel (bloc commenté en bas d'`index.html`).
+- [x] **Téléphone** — numéro `06 51 87 98 55` confirmé. WhatsApp non confirmé → bouton flottant
+      et bouton contact en mode **Appel** (`tel:`). Repasser en WhatsApp si le compte est actif.
 
 ## Données réelles déjà intégrées (scrapées)
 Nom · ville (Doussard) · **métier réel = école SIV/pilotage** (catégorie Google + go2fly.fr) ·

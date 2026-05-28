@@ -15,7 +15,8 @@ Légende : ✅ donnée réelle scrapée · ⚠️ valeur de démo réaliste à v
 - ✅ Agrément : **EFVL / CEFVL**
 
 ## Contact
-- ✅ Tél / WhatsApp : **06 51 87 98 55** (`33651879855`) — *vérifier que WhatsApp est actif*
+- ✅ Tél : **06 51 87 98 55** (numéro confirmé). WhatsApp non confirmé → bouton flottant et
+  bouton contact en mode **Appel** (`tel:`), pas de lien `wa.me`.
 - ✅ Email : **alex_ciuhandu@yahoo.com**
 - ✅ Adresse : Camping Sandaya La Nublière, 30 Allée de la Nublière, 74210 Doussard
 - ✅ Facebook : fb.com/786836194801095 · Instagram : non trouvé (`#`)
