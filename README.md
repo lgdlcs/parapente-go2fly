@@ -9,9 +9,10 @@ Lucas Legrand. One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **G
 3. URL : `https://pouetpouets.github.io/parapente-go2fly/` — le fichier `.nojekyll` est déjà présent.
 
 ## ⚠️ À finaliser avant d'envoyer l'URL au prospect
-- [ ] **Avis & note Google** — remplacer les 6 avis et le badge « 4.9 / 128 » (valeurs de démo
-      réalistes) par les vrais, depuis la fiche Google Business de Go2Fly.
-- [ ] **Tarifs** — valider/corriger les prix `90 / 140 / 180 €` (standards Annecy de démo).
+- [x] **Note Google** — badge réglé sur les vrais chiffres : **5,0 / 280 avis**.
+- [ ] **Textes d'avis** — les 6 cartes d'avis sont encore de la démo (Google bloque l'extraction
+      des textes). À remplacer par 6 vrais avis copiés depuis la fiche Google Business.
+- [ ] **Tarifs** — aucun prix public trouvé : valider/corriger `90 / 140 / 180 €` (standards Annecy).
 - [x] **Formulaire** — endpoint Formspree branché (`formspree.io/f/xnjrlebb`). Les messages
       arrivent par email ; le champ caché `prospect` identifie la maquette source.
 - [ ] **Analytics** — créer un compte GoatCounter et remplacer `demo.goatcounter.com` dans

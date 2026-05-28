@@ -22,11 +22,12 @@ Légende : ✅ donnée réelle scrapée · ⚠️ valeur de démo réaliste à v
 - ⚠️ GoatCounter : `demo` / tag `go2fly` → **créer un compte réel**
 - ✅ SITE_URL : `https://pouetpouets.github.io/parapente-go2fly`
 
-## Tarifs ⚠️ (standards Annecy — à valider)
+## Tarifs ⚠️ (aucune info publique trouvée — standards Annecy à valider)
 - Découverte 90 € · Prestige 140 € (mise en avant) · Sensations 180 €
 
-## Avis Google ⚠️ (à remplacer par les vrais)
-- Badge : 4.9 / 128 avis — 6 avis de démo (ton inspiré des retours réels sur « Alex »)
+## Avis Google
+- ✅ Badge : **5,0 / 280 avis** (chiffres réels Google, mai 2026)
+- ⚠️ 6 textes d'avis = démo (Google bloque l'extraction des textes ; à remplacer par 6 vrais avis)
 
 ## Médias
 - Photos de secours alpines (CC, dont Col de la Forclaz / lac d'Annecy) — voir `images/CREDITS.md`.
