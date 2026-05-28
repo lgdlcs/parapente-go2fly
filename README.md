@@ -6,7 +6,7 @@ Lucas Legrand. One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **G
 ## Déployer sur GitHub Pages
 1. Pousser ce repo sur GitHub (commandes ci-dessous).
 2. `Settings → Pages → Source : Deploy from a branch → main / (root)`.
-3. URL : `https://<USER>.github.io/parapente-go2fly/` — le fichier `.nojekyll` est déjà présent.
+3. URL : `https://pouetpouets.github.io/parapente-go2fly/` — le fichier `.nojekyll` est déjà présent.
 
 ## ⚠️ À finaliser avant d'envoyer l'URL au prospect
 - [ ] **Avis & note Google** — remplacer les 6 avis et le badge « 4.9 / 128 » (valeurs de démo
@@ -16,8 +16,7 @@ Lucas Legrand. One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **G
       `index.html` (sans ça, le formulaire affiche une erreur à l'envoi).
 - [ ] **Analytics** — créer un compte GoatCounter et remplacer `demo.goatcounter.com` dans
       `index.html`, ou supprimer le bloc `<script ... goatcounter>`.
-- [ ] **URL** — mettre ton vrai pseudo GitHub dans `SITE_URL` (`<link rel="canonical">` +
-      `og:image`), actuellement `lucas-legrand`.
+- [x] **URL** — `SITE_URL` réglé sur `pouetpouets.github.io/parapente-go2fly` (canonical + og).
 - [ ] **Photos** (optionnel mais conseillé) — remplacer les photos de secours (sous licence CC,
       voir `images/CREDITS.md`) par celles de Go2Fly, en gardant les mêmes noms de fichiers.
 - [ ] **WhatsApp** — vérifier que le `06 51 87 98 55` est bien sur WhatsApp ; sinon basculer le

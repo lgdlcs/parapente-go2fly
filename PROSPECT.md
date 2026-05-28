@@ -20,7 +20,7 @@ Légende : ✅ donnée réelle scrapée · ⚠️ valeur de démo réaliste à v
 ## Formulaire & suivi (à configurer)
 - ⚠️ Formspree : `demo` → **créer un endpoint réel**
 - ⚠️ GoatCounter : `demo` / tag `go2fly` → **créer un compte réel**
-- ⚠️ SITE_URL : `https://lucas-legrand.github.io/parapente-go2fly` → **confirmer le pseudo GitHub**
+- ✅ SITE_URL : `https://pouetpouets.github.io/parapente-go2fly`
 
 ## Tarifs ⚠️ (standards Annecy — à valider)
 - Découverte 90 € · Prestige 140 € (mise en avant) · Sensations 180 €
