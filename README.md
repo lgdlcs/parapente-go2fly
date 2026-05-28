@@ -7,7 +7,7 @@ One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **GitHub Pages**.
 ## Déployer sur GitHub Pages
 1. Pousser ce repo sur GitHub (commandes ci-dessous).
 2. `Settings → Pages → Source : Deploy from a branch → main / (root)`.
-3. URL : `https://pouetpouets.github.io/parapente-go2fly/` — le fichier `.nojekyll` est déjà présent.
+3. URL : `https://lgdlcs.github.io/parapente-go2fly/` — le fichier `.nojekyll` est déjà présent.
 
 ## ⚠️ À finaliser avant d'envoyer l'URL au prospect
 - [x] **Note Google** — badge réglé sur les vrais chiffres : **5,0 / 280 avis**.
@@ -19,7 +19,7 @@ One-pager statique HTML/CSS/JS, hébergeable gratuitement sur **GitHub Pages**.
       arrivent par email ; le champ caché `prospect` identifie la maquette source.
 - [x] **Analytics** — GoatCounter branché (`legrand.goatcounter.com`, tag `/go2fly`). Stats
       d'ouverture visibles sur `https://legrand.goatcounter.com`.
-- [x] **URL** — `SITE_URL` réglé sur `pouetpouets.github.io/parapente-go2fly` (canonical + og).
+- [x] **URL** — `SITE_URL` réglé sur `lgdlcs.github.io/parapente-go2fly` (canonical + og).
 - [ ] **Photos** (optionnel mais conseillé) — remplacer les photos de secours (sous licence CC,
       voir `images/CREDITS.md`) par celles de Go2Fly, en gardant les mêmes noms de fichiers.
 - [x] **Téléphone** — numéro `06 51 87 98 55` confirmé. WhatsApp non confirmé → bouton flottant

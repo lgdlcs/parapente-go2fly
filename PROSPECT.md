@@ -24,7 +24,7 @@ Légende : ✅ donnée réelle scrapée · ⚠️ valeur de démo réaliste à v
 ## Formulaire & suivi (à configurer)
 - ✅ Formspree : `f/xnjrlebb` (endpoint réel, partagé entre prospects)
 - ✅ GoatCounter : `legrand.goatcounter.com` (compte alt-tab studio), tag `/go2fly`
-- ✅ SITE_URL : `https://pouetpouets.github.io/parapente-go2fly`
+- ✅ SITE_URL : `https://lgdlcs.github.io/parapente-go2fly`
 
 ## Tarifs ⚠️ (aucune info publique trouvée — prix de stages SIV plausibles à valider)
 - SIV Initiation 360 € (2 j) · SIV Perfectionnement 540 € (3 j, mise en avant) · Pilotage & coaching 190 € (jour)
